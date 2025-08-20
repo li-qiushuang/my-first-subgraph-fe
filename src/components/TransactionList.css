@@ -1,0 +1,151 @@
+.transaction-list.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  margin: 20px 0;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.card-title i {
+  margin-right: 12px;
+  color: #3498db;
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.transactions-table th {
+  background-color: #f8f9fa;
+  padding: 12px 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #2c3e50;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.transactions-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+.transaction-row:hover {
+  background-color: #f8f9fa;
+}
+
+.tx-hash, .tx-from, .tx-to {
+  font-family: monospace;
+  color: #2c3e50;
+}
+
+.tx-time,.tx-block {
+  color: #6c757d;
+}
+
+.tx-value {
+  font-weight: 600;
+  color: #27ae60;
+}
+
+.tx-actions {
+  text-align: center;
+}
+
+.tx-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.3s;
+}
+
+.tx-btn:hover {
+  background: #2980b9;
+}
+
+.tx-btn i {
+  margin-right: 5px;
+  font-size: 0.8rem;
+}
+
+.view-all-btn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #e9ecef;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  color: #3498db;
+  transition: all 0.3s;
+}
+
+.view-all-btn:hover {
+  background: #f8f9fa;
+}
+
+.view-all-btn i {
+  margin-left: 8px;
+  font-size: 0.8rem;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .transactions-table {
+    font-size: 0.9rem;
+  }
+  
+  .transactions-table th, 
+  .transactions-table td {
+    padding: 8px 10px;
+  }
+  
+  .transactions-table th:nth-child(1),
+  .transactions-table td:nth-child(1) {
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 576px) {
+  .transaction-list.card {
+    padding: 16px;
+  }
+  
+  .card-title {
+    font-size: 1.25rem;
+  }
+  
+  .transactions-table {
+    font-size: 0.8rem;
+  }
+  
+  .tx-btn {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+  }
+}
